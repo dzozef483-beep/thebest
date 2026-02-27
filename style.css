@@ -1,0 +1,515 @@
+.blue{
+    color: rgba(52, 84, 122, 1);
+}
+.type{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+@media (min-width: 1024px) {
+.long{
+    width: 100%;
+    height: 2500px;
+}
+.main{
+    width: 100%;
+    height: 720px;
+    background-color: rgba(238, 239, 241, 1);
+}
+.pading{
+  padding-left: 399px;
+  padding-top: 79px;
+}
+.minsize{
+    width: 254px;
+    height: 200px;
+    font-size: 16px;
+    text-align: center;
+    justify-items: center;
+    padding-left: 300px;
+    padding-top: 40px;
+}
+.box{
+   display: inline-flex;
+   vertical-align: auto;
+   gap: 40px;
+}
+.position{
+ padding-left: 399px;
+ padding-top: 162px; 
+ height: 45px;
+ width: 541px;
+ text-align: left;
+ font-size: 48px;
+ margin: 0;
+}
+.textthird{
+    width: 541px;
+    height: 67px;
+    padding-left: 399px;
+    margin-top: 20px;
+    font-size: 16px;
+}
+.button{
+    width: 225px;
+    height: 65px;
+    margin-left: 399px;
+    font-size: 16px;
+    background-color: rgba(52, 84, 122, 1);
+    color: rgba(255, 255, 255, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+.aboutme{
+    display: flex;
+    text-align: left;
+    width: 405px;
+    height: 30px;
+}
+.marginfirst{
+    width: 540;
+    height: 67;
+    padding-top: 112px;
+    margin-left: 690px;
+    margin-right: 690px;
+}
+.color{
+    color: rgba(114, 114, 114, 1);
+}
+.middle{
+    text-align: center;
+    font-size: 32px;
+}
+.blueblock{
+    width: 100%;
+    height: 250px;
+    margin-top: 100px;
+    background-color:rgba(52, 84, 122, 1);
+
+}
+.inblock{
+    display: flex;
+    
+    margin-left: 140px;
+    margin-bottom: 100px;
+    padding-top: 100px;
+    margin-right: 423px;
+}
+.picture{
+    width: 50px;
+    height: 50px;
+}
+.forty{
+    width: 36px;
+    height: 19px;
+    font-size: 21px;
+    margin: 0;
+}
+.projects{
+  width: 71px;
+  height: 15px;
+  font-size: 16px;
+  margin: 0;
+}
+.marginsecond{
+    margin-top: 100px;
+    margin-left: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.textsecond{
+
+}
+.box{
+    display: flex;
+    width: 141px;
+    height: 50px;
+}
+.white{
+    color: white;
+
+}
+.near{
+    width: 71px;
+    height: 44px;
+    text-align: center;
+    justify-items: center;
+    margin-right: 45px;
+}
+.big{
+    width: 100%;
+    height: 1004px;
+    background-color: rgba(238, 239, 241, 1);
+}
+.video{
+    width: 90%;
+    height: 600px;
+    padding-top: 57px;
+    position: relative;
+    display: flex;
+    text-align: center;
+}
+.container{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 1);
+    margin: auto;
+}
+.final{
+    height: 151px;
+    width: 100%;
+    background-color: rgba(52, 84, 122, 1);
+}
+.Ostap{
+  margin-left: 406px;
+  padding-top: 50px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 21px
+;
+}
+.rights{
+  margin-left: 406px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 1);
+}
+.triangle{
+  border-left: 18px;
+  border-top: 12px;
+  border-bottom: 12px;
+  border: solid;
+  background-color: black;
+}
+}
+@media (max-width: 768px) {
+.long{
+    width: 100vw;
+    height: 2500px;
+}
+.main{
+    width: 150vw;
+    height: 720px;
+    background-color: rgba(238, 239, 241, 1);
+}
+.pading{
+  padding-left: 100px;
+  padding-top: 79px;
+}
+.minsize{
+    width: 254px;
+    height: 200px;
+    font-size: 16px;
+    text-align: center;
+    justify-items: center;
+    padding-left: 300px;
+    padding-top: 40px;
+}
+.box{
+   display: inline-flex;
+   vertical-align: auto;
+   gap: 40px;
+}
+.size{
+    font-size: 40px;
+}
+.position{
+ padding-left: 399px;
+ padding-top: 50px; 
+ height: 45px;
+ width: 541px;
+ text-align: left;
+ font-size: 48px;
+ margin: 0;
+}
+.textthird{
+    width: 541px;
+    height: 67px;
+    padding-left: 399px;
+    margin-top: 20px;
+    font-size: 32px;
+}
+.button{
+    width: 400px;
+    height: 65px;
+    margin-left: 399px;
+    margin-top: 100px;
+    font-size: 16px;
+    background-color: rgba(52, 84, 122, 1);
+    color: rgba(255, 255, 255, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+} 
+.aboutme{
+    display: flex;
+    text-align: left;
+    width: 405px;
+    height: 30px;
+}
+.marginfirst{
+    width: 540;
+    height: 67;
+    padding-top: 50px;
+    margin-left: 690px;
+    margin-right: 690px;
+}
+.color{
+    color: rgba(114, 114, 114, 1);
+}
+.middle{
+    text-align: center;
+    font-size: 32px;
+}
+.blueblock{
+    width: 150vw;
+    height: 250px;
+    margin-top: 100px;
+    background-color:rgba(52, 84, 122, 1);
+
+}
+.inblock{
+    display: flex;
+    
+    margin-left: 140px;
+    margin-bottom: 100px;
+    padding-top: 100px;
+    margin-right: 423px;
+}
+.picture{
+    width: 50px;
+    height: 50px;
+}
+.forty{
+    width: 36px;
+    height: 19px;
+    font-size: 21px;
+    margin: 0;
+}
+.projects{
+  width: 71px;
+  height: 15px;
+  font-size: 16px;
+  margin: 0;
+}
+.marginsecond{
+    margin-top: 100px;
+    margin-left: 10px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.textsecond{
+
+}
+.box{
+    display: flex;
+    width: 141px;
+    height: 50px;
+}
+.white{
+    color: white;
+
+}
+.near{
+    width: 71px;
+    height: 44px;
+    text-align: center;
+    justify-items: center;
+    margin-right: 45px;
+}
+.big{
+    width: 150vw;
+    height: 1004px;
+    background-color: rgba(238, 239, 241, 1);
+}
+.video{
+    width: 90%;
+    height: 600px;
+    padding-top: 57px;
+    position: relative;
+    display: flex;
+    text-align: center;
+}
+.container{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 1);
+    margin: auto;
+}
+.final{
+    height: 151px;
+    width: 150vw;
+    background-color: rgba(52, 84, 122, 1);
+}
+.Ostap{
+  margin-left: 406px;
+  padding-top: 50px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 21px
+;
+}
+.rights{
+  margin-left: 406px;
+  margin-top: 20px;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 1);
+}
+.triangle{
+  border-left: 18px;
+  border-top: 12px;
+  border-bottom: 12px;
+  border: solid;
+  background-color: black;
+}
+}
+@media (max-width: 576px) {
+.pading{
+  padding-left: 50px;
+  padding-top: 79px;
+}
+.size{
+    font-size: 55px;
+    margin: 0%;
+    }
+    .box{
+   display: inline-block;
+   gap: 55px;
+}
+     .textthird{
+    font-size: 55px;
+    width: 300vw;
+}
+  .minsize{
+    width: 100%;
+    text-align: center;
+    margin: 0;
+}
+.main{
+    width: 420%;
+    height: 100%;
+    background-color: rgba(238, 239, 241, 1);
+}
+.button{
+    width: 800px;
+    height: 130px;
+    margin-left: 399px;
+    background-color: rgba(52, 84, 122, 1);
+    color: rgba(255, 255, 255, 1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 47px;
+} 
+.marginfirst{
+    align-items: center;
+    justify-content: center;
+    width: 40%;
+    height: 100%;
+}
+.blueblock{
+    width: 400%;
+   
+    background-color:rgba(52, 84, 122, 1);
+}
+.picture{
+    width: 5%;
+    height: 5%;
+}
+.inblock{
+    display: flex;
+    margin-bottom: 100px;
+    margin-right: 423px;
+    width: 100%;
+}
+.marginsecond{
+    width: 500vw;
+    height: 50%;   
+}
+.box{
+   display: inline-block;
+   vertical-align: auto;
+   gap: 45px;
+   width: 150px;
+   height: 100px;
+}
+.forty{
+    width: 72px;
+    height: 38px;
+    font-size: 42px;
+    margin: 0;
+}
+.projects{
+  width: 71px;
+  height: 15px;
+  font-size: 32px;
+  margin: 0;
+}
+.video{
+    width: 100%;
+    height: 300px;
+    margin-top: 75px;
+    position: relative;
+    display: flex;
+    text-align: center;
+}
+.final{
+    padding-top: 50px;
+    height: 5%;
+    width: 500%;
+    background-color: rgba(52, 84, 122, 1);
+}
+.Ostap{
+  margin-left: 406px;
+  padding-top: 50px;
+  color: rgba(255, 255, 255, 1);
+  font-size: 50px
+;
+}
+.rights{
+  margin-left: 406px;
+  margin-top: 20px;
+  font-size: 33px;
+  color: rgba(255, 255, 255, 1);
+}
+}
+.color{
+    color: rgba(114, 114, 114, 1);
+}
+.middle{
+    text-align: center;
+    font-size: 32px;
+}
+.white{
+    color: white;
+
+}
+.near{
+    width: 71px;
+    height: 44px;
+    text-align: center;
+    justify-items: center;
+    margin-right: 45px;
+}
+
+.container{
+    height: 100px;
+    width: 100px;
+    border-radius: 50%;
+    background-color: rgba(255, 255, 255, 1);
+    margin: auto;
+}
+.triangle{
+  border-left: 18px;
+  border-top: 12px;
+  border-bottom: 12px;
+  border: solid;
+  background-color: black;
+}
+@media (max-width: 576px) {
+    body{
+        font-size: 50px;
+        
+    }
+}
